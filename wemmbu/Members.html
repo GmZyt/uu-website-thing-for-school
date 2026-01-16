@@ -1,0 +1,270 @@
+<!doctype html>
+<html>
+<title>Unstable Universe</title>
+
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Funnel+Display:wght@300..800&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tenor+Sans&display=swap" rel="stylesheet"> 
+<link rel="icon" type="image/x-icon" href="favicon for uu.png">
+
+<style>
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+	a:link {
+  color: white;
+  background-color: transparent;
+}
+	
+a:hover {
+  color: antiquewhite;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.group {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  gap: 5rem;
+
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.text {
+  font-size: 135%;
+  line-height: 1.4;
+  max-width: 50%;
+}
+
+.about-img {
+  max-width: 16.7%;
+  height: auto;
+  display: block;
+  margin-left: -1000px;
+}
+.accordion {
+  max-width: 1500px;
+  background-color:#453A85;
+  color: #FFF;
+  cursor: pointer;
+  padding: 20px;
+  margin: 2px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+	border-radius: 16.7px
+}
+	
+.panel.open {
+  padding-top: 1px;
+}
+	
+.active, .accordion:hover {
+  background-color: #111;
+}
+	
+.panel {
+  overflow: hidden;
+  height: 0;
+  padding: 0 20px;
+  transition: height 0.25s ease, padding 0.25s ease;
+  border-radius: 16.7px;
+  max-width: 1500px;
+  width: calc(100% - 40px);
+  margin: 4px auto;
+  background-color: rgba(0,0,0,0.5);  
+  box-sizing: border-box;
+}
+
+.accordion:after {
+  content: '\02795'; 
+  font-size: 13px;
+  color: #777;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after {
+  content: "\2796"; 
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: url("Unstable_SMP_The_Battle_for_The_Great_Sea.webp")
+    center / cover no-repeat;
+
+  opacity: 0.15;
+
+  mask-image: radial-gradient(
+    ellipse at center,
+    black 55%,
+    transparent 90%
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+	
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+.hero {
+  position: relative;
+  min-height: calc(100vh + 140px);
+  padding-top: 140px;
+  overflow: hidden;
+}
+
+		
+h2 {font-family: Funnel Display; text-align: center}	
+	
+p {font-family: Inter Tight; }
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+	
+.navbar {
+  position: fixed;
+  top: 16.7px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999999;
+  isolation: isolate;
+
+  width: calc(100% - 134px);
+}
+
+body {
+  padding-top: 100px; 
+}
+	
+ul {
+  border-style: solid;
+  border-color: #1A1A1A;
+  background-color: #453a85;
+  border-radius: 16.7px;
+  list-style-type: none;
+  padding: 6.7px;
+  overflow: hidden;
+  background-color: #453a85;
+  border-radius: 16.7px;
+  box-shadow: 0px 3.14159px 5px rgba(0,0,0, 0.67); 
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  transition: background-color 0.3s ease-in-out;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  border-radius: 16.7px;
+}
+
+ul li a:hover {
+  background-color: #111111;
+  transform: translateY(-1.67px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+ul li a:active {
+  background-color: #111111;
+  transform: translateY(0) ease;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}		
+
+hr {max-width: 1100px;}
+
+</style>
+
+<meta charset="utf-8">
+
+</head>
+<title>Unstable Universe</title>
+<body style="background-color:slateblue">
+<ul class="navbar">
+  <li style="font-family: Poppins" class="main"><a href="index.html">About Unstable</a></li>
+  <li style="font-family: Poppins"><a href="Members.html">Members</a></li>
+  <li style="font-family: Poppins"><a href="Community.html">Community</a></li>
+  <li style="font-family: Poppins"><a href="">YouTube</a></li>
+</ul>
+<div class="hero">
+<img src="minecraft_title.png" alt="Unstable Universe" width="1024" height="99" style="display: block; margin-left: auto; margin-right: auto; margin-top: 67px; margin-bottom: 67px">
+<h2 style="text-align: center; font-family: Funnel Display; font-size: 170%">Members <hr color="black"> </h2>
+<div class="group">
+  <p class="text">
+    The Unstable SMP consists of 4 main protagonists: FlameFrags, Wemmbu, ParrotX2 (known better as just Parrot), and Spokeishere (known better as Spoke). Unstable also hosts giant events, up to 1000 people, for their huge fanbase, and they constantly invite other YouTubers like Wifies, ManePear, PrinceZam, Reddoons, Spepticle, Ashswagg, and more. </p>
+
+  <img class="about-img" src="FlameFrags.webp" alt="flam">
+  <img class="about-img" src="WemmbuSkin (1).webp" alt="wemmy">
+  <img class="about-img" src="ParrotSkin.webp" alt="parot">
+  <img class="about-img" src="Spoke_skin.webp" alt="parot">
+</div>
+	<br>
+  <br>
+	<br>
+  <button class="accordion" style="font-family: Poppins; font-size: 116.7%">Flame</button>
+<div class="panel">
+  <p style="font-family: Inter Tight; font-size: 115%; color: white">FlameFrags, more commonly known as Flame, is one of the main protagonists on Unstable. His identity is about his PvP skills, and he does whatever he can to remain as the strongest player on the server. Titles and keepsakes are very important to him. He claims that he fights for vengeance, but many do not believe him. He is also known as "the Immortal Demon" because of his adaptility and the ability to survive most traps. Because he killed many players on the server, a faction called the LAW, which recently rose to power, made it their number 1 priority to capture and execute him, as their goal is to "bring justice to the server." Flame claims he "has changed", but the LAW partnered with Unstable's best assasin team, BAT (Bounty Assasin Team for short), to kill Flame, and although defeated, Flame survived and escaped. Due to this loss, Flame decided to go on a training arc to become a "master of Minecraft combat", finding many skilled players in PvP to learn from them, including top 3 PvPer Swight. The LAW, which is hunting Flame down, is being proved very unreasonable, since Flame had agreed to an exile but the LAW was still hunting him down. Their leader, LettuceK, is also being proved through the plot that he is a dictator. He had sacrificed 1000 players to the top fighters on the server knowing that he would not come out victorious and had almost destroyed an entire pirate civilization, and killed many of the pirates trying to defend their territory.<br></p>
+</div>
+<button class="accordion" style="font-family: Poppins; font-size: 116.7%">Wemmbu</button>
+<div class="panel">
+  <p style="font-family: Inter Tight; font-size: 115%; color: white">Wemmbu is a science-base PvPer on Unstable. He wields 2 maces and is very skilled at mace PvP. Although Flame regards mace PvP as no-skill, Wemmbu has demonstrated sone highly skilled moves during PvP. Previously, Wemmbu's biggest rival was Flame, constantly rematching each other to get the title of Unstable's strongest player. After a 2v1000 against the LAW, Wemmbu, defeated by Flame, decided that titles aren't worth much to him and admitted that Flame is the strongest player. Wemmbu also has access to over 100 orbital strike cannons that can be used to call shots of TNT on any spot in the SMP. Eggchan, Wemmbu's accomplice and best friend in his videos, is considered as many people as the G. O. A. T. (Greatest Of All Time.) This was originally posed as a joke, but most Unstable fans has embraced it. During Season 1 of Unstable, Wemmbu was not very powerful and could be easily overpowered or manipulated to do one's bidding. After a 3-hour-long training session video with ManePear, Wemmbu began to strat getting skilled at PvP, especially mace. The rest is history. Recently, Wemmbu faked his death after defeating Flame to explore the server in a new perspective, but Flame, who wanted a rematch, hired Parrot to find him. In the end, Parrot indeed proved that the invisible player, roaming around with high mace skills and netherite trims, called the "Invisbile Knight" was indeed Wemmbu. After being imprisoned by the LAW after the 2v1000 (Flame and Wemmbu v.s. the LAW), he manages to escape with the assistance of Spoke along with PrinceZam, who was captured after the fall of his empire. Wemmbu is currently being hunted down by the LAW.</p>
+</div>
+<button class="accordion" style="font-family: Poppins; font-size: 116.7%">Parrot</button>
+<div class="panel">
+  <p style="font-family: Inter Tight; font-size: 115%; color: white">Parrot is one of the smartest players on Unstable. His main goal is to make Unstable a better place for everyone. After the Director Arc, Parrot wished for a fresh start and decided to open a potion shop. On the outside, Parrot is just selling potions to people, but secretly he was smuggling players from spawn to help them prosper and live on the server with their full potential. He also uses his intelligence to find ancient treasures. Instead of keep everything to himself, he generously donates his loot to the community. His best friend, TheobaldTheBird (aka Theo/Theobald), helps him out a lot, especially when there are life-threatening situations because Parrot himself is not very good at fighting. Parrot also proved his intelligence by revealing that a skilled invisibile player, known as the "Invisible Knight", was indeed Wemmbu after news broke that Wemmbu had died. In the current Kings Arc, Parrot is running for King of Unstable, after trying to loot "the Tomb of the Invisbile Mafia", which gave him a new perspective of hidden treasures and was unsuccessful. The LAW, which hosted this event, and their leader, LettuceK (who is also running in the election), are planning to make the election much harder for Parrot after a high-ranking official, Spepticle, decided to "betray" the LAW and give more information about the election to Parrot.</p>
+</div>
+<button class="accordion" style="font-family: Poppins; font-size: 116.7%">Spoke</button>
+<div class="panel">
+  <p style="font-family: Inter Tight; font-size: 115%; color: white">Spokeishere, more commonly known as Spoke, is a protagonist and sometimes antagonist in Unstable. He is known to be dangerous because of his manipulation skills, and can be very powerful at times. Spoke is also a very technical player and is good at discovering exploits or glitches in-game. (disclamer: most of these glitches or exploits are actually mods and does not exist in vanilla Minecraft.) He has a pet fish called George Junior, but it has been shown that his has multiple fish all name George Jr. just in case a fish dies. His best friend is Mapicc, and in his latest video he shows that he can do absolutely anything to learn the truth and help his best friend. The context is that Mapicc had disappeared, and signs proved that he had died. Spoke, in grief, decided to threaten to blow up Capital City unless proof is given that Mapicc is either alive or dead. Spoke is notorious for exploits, as in the first episode of Unstable, he and his former friend JamatoP discovered exploits and used them to their advantage to get rich by duping valuable items, creating broken objects, and more. Despite all of this, he is sometimes very goofy in his videos and makes serious things unserious.</p>
+</div>
+	<p style="text-align: center">Above are the 4 main protagonists of Unstable.</p>
+	<br>
+	<p style="text-align: center; font-size: 150%; width: 80rem; display: block; margin-left: auto; margin-right: auto;">The 4 main members are the only people allowed to create content, but many other people, including YouTubers, have joined the server to serve as secondary or background players. Notable people include Top 1 PvPer Marlow, former Top 1 (Retired, now Top 2) PvPer ItzRealMe, and Top 3 PvPer Swight. Notable YouTubers include Wifies, PrinceZam, Ashswagg, ManePear, ClownPierce, SB737, Rekrap2, JumperWho, and Reddoons. </p>
+</div>
+
+<script>
+var acc = document.getElementsByClassName("accordion");
+
+for (var i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function () {
+    this.classList.toggle("active");
+    var panel = this.nextElementSibling;
+
+    panel.classList.toggle("open");
+
+    if (panel.style.height) {
+      panel.style.height = null;
+    } else {
+      panel.style.height = panel.scrollHeight + "px";
+    }
+  });
+}
+</script>
+
+</body>
+</html>
